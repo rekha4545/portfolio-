@@ -1,0 +1,1 @@
+Open index.html locally. Pages: Home (experience, skills, education), Projects & Certifications, Contact. Upload all files to GitHub Pages to publish. Credential links are sourced from the resume and not independently verified. Wheat project link omitted because the resume link points to a differently named repository. Original resume excluded for privacy.
